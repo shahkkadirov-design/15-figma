@@ -1,0 +1,467 @@
+*{
+    list-style: none;
+    text-decoration: none;
+}
+.header{
+    max-width: 1430px;
+    margin: 0 auto;
+    background: #fce9f0;
+    padding-bottom: 2%;
+}
+.header__container{
+    font-family: sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 80px;
+    padding-left: 80px;
+}
+.header__container:hover{
+    border: 2px solid rgb(96, 96, 235);
+}
+.header__container-list{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.header__container-image{
+    width: 69px;
+height: 69px;
+
+
+}
+.header__container-btn{
+   margin-left: 100px;
+   background-color: #D23166;
+   padding:  10px 20px;
+   border-radius: 5px;
+   color: white;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   border: none;
+   transition: 1s ease-in-out;
+   cursor: pointer;
+
+}
+.header__container-btn:hover{
+    transform: translateY(-10);
+    box-shadow: 8px 8px 8px gray;
+}
+.header__container-list-item1{
+    color: #D23166;
+    font-family: Roboto;
+font-weight: bold;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.header__container-list-item1:hover{
+        color: #D23166;
+}
+.item01{
+    font-weight: 300;
+    color: gray;
+}
+.item01:hover{
+    color: #D23166;
+}
+.header-name{
+    margin-top: 80px;
+    padding-bottom: 80px;
+}
+.header-name-content{
+    width: 172px;
+height: 16px;
+font-family: Roboto;
+font-weight: 500;
+font-size: 14px;
+line-height: 00%;
+letter-spacing: 10%;
+margin-top: 0px;
+margin-left: 5px;
+top: 40px;
+position: relative;
+}
+.header-name-title{
+    width: 755px;
+height: 130px;
+font-family: Fredoka One;
+font-weight: 6000;
+font-size: 37.33px;
+line-height: 170%;
+letter-spacing: 20%;
+top: 0;}
+.header-name-description{
+    font-family: Hind Madurai;
+font-weight: 400;
+font-size: 18px;
+line-height: 27px;
+letter-spacing: 0%;
+width: 483px;
+height: 78px;}
+.header-name-container{
+    padding-left: 80px;
+    padding-right: 80px;
+    display: flex;
+}
+.header-name-button{
+padding: 10px 40px;
+background: #D23166;
+color: white;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-weight: bold;
+border: none;
+align-items: center;
+border-radius: 5px;
+margin-top: 60px;
+transition: 1s ease-in-out;
+cursor: pointer;
+}
+.header-name-button:hover{
+    box-shadow: 8px 8px 8px rgb(104, 101, 101);
+    transform: translateY(-10);
+}
+.header-name-container-img-name{
+    position: relative;
+    right: 580px;
+    top: 120px;
+    rotate: -4.79;
+
+}
+.header-name-second-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.header-name-second{
+    padding-top: 4%;
+    background: white;
+    max-width: 1430px;
+    margin: 0 auto;
+}
+.header-name-container-second-img{
+    padding-left: 50px ;
+}
+.header-name-container-second-content{
+    font-family: Hind Madurai;
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+padding-left: 15px ;
+
+
+}
+.header-name-container-second-description{
+    font-family: Hind Madurai;
+font-weight: 400;
+font-size: 16px;
+letter-spacing: 0%;
+text-align: center;
+width: 198px;
+color: gray;
+
+
+}
+.main{
+    max-width: 1430px;
+    margin: 0 auto;
+    background: #f9e5ec;
+}
+.main__container{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 80px;
+    padding-right: 80px;
+    align-items: center;
+
+}
+.container__list{
+    align-items: center;
+}
+.container__list-item{
+    font-family: Hind Madurai;
+font-weight: 500;
+font-size: 30.2px;
+line-height: 201.00000000000001%;
+letter-spacing: 0%;
+width: 559px;
+height: 98.2698974609375px;
+padding-bottom: 50px;
+
+}
+.container__list-description{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color: gray;
+width: 442px;
+height: 58.15973663330078px;
+
+
+}
+.header-name-button-main{
+    padding: 10px 40px;
+    background: #D23166;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    border: none;
+    align-items: center;
+    border-radius: 5px;
+    transition: 1s ease-in-out;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.header-name-button-main:hover{
+    box-shadow: 8px 8px 8px rgb(104, 101, 101);
+    transform: translateY(-10);}
+    .main-container-title{
+        text-align: center;
+        font-family: Hind Madurai;
+font-weight: 600;
+font-size: 44.2px;
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+    .main-container__list{
+        font-family: Roboto;
+font-weight: 500;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+display: flex;
+gap: 70px;
+justify-content: center;
+color: gray;
+padding-top: 50px;
+    }
+    .main-container{
+        max-width: 1430px;
+        margin: 0 auto;
+        padding-top: 80px;
+
+    }
+    .main-container_item{
+        color: black;
+        border-bottom: 2px solid #D23166;
+    }
+    .main__container__box{
+        display: flex;
+        align-items: center;
+        padding-left: 170px;
+    }
+    .main__container_img{
+        width: 580px;
+height: 415px;
+
+    }
+    .main__container_list{
+        width: 454px;
+height: 234px;
+align-items:center;
+    }
+    #unique{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .main__container_img_zero{
+        width: 69px;
+height: 58px;
+border-radius: 30px;
+    }
+    .box-name-item{
+        position: relative;
+        bottom: 20px;
+    }
+    .box-name-item-second{
+        font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+width: 322px;
+height: 53px;
+    }
+    .nuqta{
+        color: #F6762C;
+        font-size: 38px;
+    position: relative;
+top: 5px;}
+.main_container_img_container{
+    align-items: center;
+    position: relative;
+    top: 50px;
+    left: 40px;
+
+}
+
+.main__container_img_zero2{
+      width: 49px;
+height: 38px;
+border-radius: 30px;
+position: relative;
+bottom: 10px;
+border: 2px solid #D23166;
+}
+.main__container_img_zero1{
+         width: 69px;
+height: 58px;
+border-radius: 30px;
+border: 2px solid#D23166;
+}
+.maim_img{
+    position: relative;
+    bottom: 20px;
+    
+}
+.main__container_box-name-list{
+    margin-left: 200px;
+}
+.main__container_box-name{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.main_box_btn{
+    width: 183px;
+height: 90px;
+position: relative;
+top: 5px;
+right: 40px;
+}
+.main_box_btn1{
+    width: 183px;
+height: 80px;
+position: relative;
+right: 30px;
+
+
+}
+.last_section_list-sub{
+    font-family: Roboto;
+font-weight: 500;
+font-size: 44.2px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.last_section_list-title{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 22px;
+line-height: 120%;
+letter-spacing: 1%;
+width: 607px;
+height: 60px;
+color: #0F0101;
+}
+.last_section_list-description{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 22px;
+line-height: 200%;
+letter-spacing: 0%;
+
+}
+.main__last_section{
+    display: flex;
+align-items: center;
+gap: 320px;}
+.main__last_section_img{
+    position: relative;
+    left: 200px;
+    top: 100px;
+}
+.before_footer{
+    max-width: 1430px;
+    margin: 0 auto;
+    margin-top: 200px;
+    padding-bottom: 100px;
+}
+.before_footer-sub{
+    width: 422px;
+height: 123px;
+align-items: baseline;
+text-align: center;
+padding-left: 500px;
+letter-spacing: 2px;
+}
+.before_footer_button{
+    position: relative;
+   margin-left: 450px;
+   bottom: 50px;
+   width: 400px;
+height: 44px;
+}
+.before_footer_button_name{
+    position: relative;
+   bottom: 50px;
+   width: 94px;
+height: 48px;
+color: white;
+background: #D23166;
+transition: 1s ease-in-out;
+
+}
+.before_footer_button_name:hover{
+    box-shadow: 8px 8px 8px gray;
+    transform: translateY(-10);
+}
+.footer_list_title{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: 1%;
+width: 307px;
+height: 47px;
+}
+.footer_list_sub{
+position: relative;
+top: 18px;}
+.footer_logo{
+    width: 129px;
+height: 129px;
+padding-left: 30px;
+padding-top: 20px;
+}
+.footer_btn{
+    width: 200px;
+height: 31px;
+color: white;
+border: 1px solid #D23166;
+}
+.footer_btn-name{
+        width: 100px;
+height: 37px;
+color: white;
+border: 1px solid #D23166;
+background: #D23166;
+
+}
+.footer_list{
+    color: white;
+    padding-right: 100px;
+}
+footer{
+    max-width: 1430px;
+    margin: 0 auto;
+    background: black;
+    gap: 100px;
+}
+.footer__container{
+    display: flex;
+    align-items: center;
+}
